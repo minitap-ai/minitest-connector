@@ -8,4 +8,4 @@ require (
 	go.yaml.in/yaml/v3 v3.0.5
 )
 
-require golang.org/x/net v0.26.0 // indirect
+require golang.org/x/net v0.55.0 // indirect
